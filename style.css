@@ -1,0 +1,89 @@
+. {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #444;
+  text-decoration: underline;
+}
+
+.info {
+  background-color: #f9e0e0;
+  padding: 15px;
+  margin: 15px 0;
+  border: 2px solid #e57373;
+  border-radius: 8px;
+  font-style: oblique;
+}
+.fav {
+  list-style-type: square;
+  margin-left: 20px;
+  padding: 10px;
+  border: 2px solid #4a4aff;
+  background-color: #e6e6ff;
+}
+
+.highlight {
+  background-color: #d0ffd6;
+  padding: 15px;
+  border-left: 6px solid #4caf50;
+ font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Footer */
+.footer-text {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  padding: 15px 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inline-test {
+  display: inline;
+  background: yellow;
+}
+
+.block-test {
+  display: block;
+  background: lightblue;
+  margin-top: 10px;
+}
